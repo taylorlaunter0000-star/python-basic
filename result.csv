@@ -1,0 +1,4 @@
+name,age,address,rollno,maths,english,science,totalmarks,percentage,status
+subash,21,kathmandu,1,56,65,76,197,65.67,Pass
+subash,21,kathmandu,2,56,65,65,186,62.0,Pass
+subash,21,kathmandu ,21,90,45,34,169,56.33,Fail
